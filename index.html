@@ -346,7 +346,7 @@ button{font:inherit;color:inherit}
       </div>
       <dl class="facts">
         <div><dt>총괄책임 연구과제<span class="en" lang="en">Projects led as PI</span></dt><dd>25건</dd></div>
-        <div><dt>국제 논문<span class="en" lang="en">International papers</span></dt><dd>25편<small>심사 중 5편 포함<span class="en" lang="en">incl. 5 under review</span></small></dd></div>
+        <div><dt>국제 논문<span class="en" lang="en">International papers</span></dt><dd>20편<small>심사 중 5편 별도<span class="en" lang="en">plus 5 under review</span></small></dd></div>
         <div><dt>국내 논문<span class="en" lang="en">Domestic papers</span></dt><dd>33편</dd></div>
         <div><dt>국제 학술발표<span class="en" lang="en">Conference talks</span></dt><dd>10건</dd></div>
         <div><dt>등록 특허<span class="en" lang="en">Registered patents</span></dt><dd>3건</dd></div>
@@ -665,30 +665,15 @@ button{font:inherit;color:inherit}
     <h2 class="band-title">논문<span class="en" lang="en">Publications</span></h2>
     <div class="band-body">
       <div class="tabs" role="tablist" aria-label="논문 구분 (Publication type)">
-        <button class="tab" type="button" role="tab" id="tab-intl" aria-controls="panel-intl" aria-selected="true">국제 논문 25편 <span class="eni" lang="en">International</span></button>
+        <button class="tab" type="button" role="tab" id="tab-intl" aria-controls="panel-intl" aria-selected="true">국제 논문 20편 <span class="eni" lang="en">International</span></button>
         <button class="tab" type="button" role="tab" id="tab-dom" aria-controls="panel-dom" aria-selected="false" tabindex="-1">국내 논문 33편 <span class="eni" lang="en">Domestic</span></button>
+        <button class="tab" type="button" role="tab" id="tab-review" aria-controls="panel-review" aria-selected="false" tabindex="-1">심사 중 5편 <span class="eni" lang="en">Under review</span></button>
       </div>
 
       <div class="panel" id="panel-intl" role="tabpanel" aria-labelledby="tab-intl">
-        <h3 class="sub panel-title">국제 논문 25편 <span class="eni" lang="en">International papers</span></h3>
+        <h3 class="sub panel-title">국제 논문 20편 <span class="eni" lang="en">International papers</span></h3>
         <!-- 논문을 추가하려면 아래 <li class="row"> … </li> 한 묶음을 복사해 맨 위에 붙이고 내용을 바꾸세요. -->
         <ol class="rows rows-pub" data-limit="10" data-unit="편">
-          <li class="row">
-            <span class="row-when">2027</span>
-            <div>
-              <p class="row-title">Ecological accessibility for evaluating habitat availability: Integrating habitat supply, relative demand, and landscape resistance in California pumas</p>
-              <p class="row-meta"><i>Ecological Indicators</i> (SCIE)</p>
-            </div>
-            <div class="tags"><span class="tag tag-lead" lang="en">Corresponding author</span><span class="tag tag-review" lang="en">Major revision</span></div>
-          </li>
-          <li class="row">
-            <span class="row-when">2027</span>
-            <div>
-              <p class="row-title">Opening a Legal Pathway for Corporate Participation in Ecological Restoration: Participation Types and Public Recognition in South Korea</p>
-              <p class="row-meta"><i>Restoration Ecology</i> (SCIE)</p>
-            </div>
-            <div class="tags"><span class="tag tag-lead" lang="en">First author</span><span class="tag tag-review" lang="en">Under review</span></div>
-          </li>
           <li class="row">
             <span class="row-when">2027</span>
             <div>
@@ -700,34 +685,10 @@ button{font:inherit;color:inherit}
           <li class="row">
             <span class="row-when">2027</span>
             <div>
-              <p class="row-title">Climate-adaptive forestation planning for carbon neutrality: integrating species distribution models, CO₂ fertilization, and integer linear programming in South Korea</p>
-              <p class="row-meta"><i>Carbon Balance and Management</i> (SCIE)</p>
-            </div>
-            <div class="tags"><span class="tag tag-lead" lang="en">Corresponding author</span><span class="tag tag-review" lang="en">Major revision</span></div>
-          </li>
-          <li class="row">
-            <span class="row-when">2027</span>
-            <div>
-              <p class="row-title">Integrating public land-cover data and local governance to identify and assess degraded land at the national scale: a practical framework for restoration prioritization</p>
-              <p class="row-meta"><i>Restoration Ecology</i> (SCIE)</p>
-            </div>
-            <div class="tags"><span class="tag tag-lead" lang="en">First author</span><span class="tag tag-review" lang="en">Under review</span></div>
-          </li>
-          <li class="row">
-            <span class="row-when">2027</span>
-            <div>
               <p class="row-title">Spatial analysis of land surface temperature differences between land cover policy scenarios by integrating FLUS simulation with machine-learning LST prediction</p>
               <p class="row-meta"><i>Theoretical and Applied Climatology</i> (SCIE)</p>
             </div>
             <div class="tags"><span class="tag" lang="en">Co-author</span><span class="tag" lang="en">Accepted</span></div>
-          </li>
-          <li class="row">
-            <span class="row-when">2027</span>
-            <div>
-              <p class="row-title">Multiscale spatial heterogeneity and cross-city transfer ability of urban morphology in urban noise</p>
-              <p class="row-meta"><i>Cities</i> (SCIE)</p>
-            </div>
-            <div class="tags"><span class="tag tag-lead" lang="en">Corresponding author</span><span class="tag tag-review" lang="en">Under review</span></div>
           </li>
           <li class="row">
             <span class="row-when">2027</span>
@@ -1143,6 +1104,54 @@ button{font:inherit;color:inherit}
               <p class="row-meta">한국전통조경학회지 (KCI)</p>
             </div>
             <div class="tags"><span class="tag tag-lead">주저자 <span class="eni" lang="en">Lead author</span></span></div>
+          </li>
+        </ol>
+      </div>
+
+      <div class="panel" id="panel-review" role="tabpanel" aria-labelledby="tab-review">
+        <h3 class="sub panel-title">심사 중 5편 <span class="eni" lang="en">Under review and in revision</span></h3>
+        <p class="list-note" lang="en">Manuscripts under review or in revision (major or minor). Accepted papers are listed under International or Domestic.</p>
+        <!-- 심사 중(Under review, Major/Minor revision) 논문은 여기에 두고, 게재 확정(Accepted)되면 국제 또는 국내 탭으로 옮기세요. -->
+        <ol class="rows rows-pub" data-limit="10" data-unit="편">
+          <li class="row">
+            <span class="row-when">2027</span>
+            <div>
+              <p class="row-title">Ecological accessibility for evaluating habitat availability: Integrating habitat supply, relative demand, and landscape resistance in California pumas</p>
+              <p class="row-meta"><i>Ecological Indicators</i> (SCIE)</p>
+            </div>
+            <div class="tags"><span class="tag tag-lead" lang="en">Corresponding author</span><span class="tag tag-review" lang="en">Major revision</span></div>
+          </li>
+          <li class="row">
+            <span class="row-when">2027</span>
+            <div>
+              <p class="row-title">Opening a Legal Pathway for Corporate Participation in Ecological Restoration: Participation Types and Public Recognition in South Korea</p>
+              <p class="row-meta"><i>Restoration Ecology</i> (SCIE)</p>
+            </div>
+            <div class="tags"><span class="tag tag-lead" lang="en">First author</span><span class="tag tag-review" lang="en">Under review</span></div>
+          </li>
+          <li class="row">
+            <span class="row-when">2027</span>
+            <div>
+              <p class="row-title">Climate-adaptive forestation planning for carbon neutrality: integrating species distribution models, CO₂ fertilization, and integer linear programming in South Korea</p>
+              <p class="row-meta"><i>Carbon Balance and Management</i> (SCIE)</p>
+            </div>
+            <div class="tags"><span class="tag tag-lead" lang="en">Corresponding author</span><span class="tag tag-review" lang="en">Major revision</span></div>
+          </li>
+          <li class="row">
+            <span class="row-when">2027</span>
+            <div>
+              <p class="row-title">Integrating public land-cover data and local governance to identify and assess degraded land at the national scale: a practical framework for restoration prioritization</p>
+              <p class="row-meta"><i>Restoration Ecology</i> (SCIE)</p>
+            </div>
+            <div class="tags"><span class="tag tag-lead" lang="en">First author</span><span class="tag tag-review" lang="en">Under review</span></div>
+          </li>
+          <li class="row">
+            <span class="row-when">2027</span>
+            <div>
+              <p class="row-title">Multiscale spatial heterogeneity and cross-city transfer ability of urban morphology in urban noise</p>
+              <p class="row-meta"><i>Cities</i> (SCIE)</p>
+            </div>
+            <div class="tags"><span class="tag tag-lead" lang="en">Corresponding author</span><span class="tag tag-review" lang="en">Under review</span></div>
           </li>
         </ol>
       </div>
